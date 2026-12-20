@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "smart_horse_route_quality_v1",
+  "cases": [
+    {
+      "schema_version": "1.0",
+      "case_id": "park_dinner_shenzhen",
+      "description": "Two-stop park and dinner route from a public test origin.",
+      "tags": ["smoke", "scenario:family", "region:shenzhen_nanshan"],
+      "default_repetitions": 3,
+      "request": {
+        "message": "安排一个公园散步，再找一家适合晚餐的餐厅。",
+        "city": "深圳",
+        "district": "南山区",
+        "start_time": "14:00",
+        "duration_hours": 4,
+        "group_type": "family",
+        "origin_longitude": 113.94,
+        "origin_latitude": 22.51
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "case_id": "movie_dinner_beijing",
+      "description": "Two-stop movie and dinner route from a public test origin.",
+      "tags": ["smoke", "scenario:date", "region:beijing_dongcheng"],
+      "default_repetitions": 3,
+      "request": {
+        "message": "安排一次看电影，再找一家适合晚餐的餐厅。",
+        "city": "北京",
+        "district": "东城区",
+        "start_time": "15:00",
+        "duration_hours": 5,
+        "group_type": "date",
+        "origin_longitude": 116.397,
+        "origin_latitude": 39.908
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "case_id": "museum_dinner_shanghai",
+      "description": "Two-stop museum and dinner route from a public test origin.",
+      "tags": ["smoke", "scenario:friends", "region:shanghai_huangpu"],
+      "default_repetitions": 3,
+      "request": {
+        "message": "安排一个博物馆参观，再找一家适合晚餐的餐厅。",
+        "city": "上海",
+        "district": "黄浦区",
+        "start_time": "13:30",
+        "duration_hours": 5,
+        "group_type": "friends",
+        "origin_longitude": 121.4737,
+        "origin_latitude": 31.2304
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "case_id": "park_dinner_guangzhou",
+      "description": "Two-stop park and dinner route from a public test origin.",
+      "tags": ["full", "scenario:family", "region:guangzhou_yuexiu"],
+      "default_repetitions": 3,
+      "request": {
+        "message": "安排一个公园散步，再找一家适合晚餐的餐厅。",
+        "city": "广州",
+        "district": "越秀区",
+        "start_time": "14:00",
+        "duration_hours": 4,
+        "group_type": "family",
+        "origin_longitude": 113.2644,
+        "origin_latitude": 23.1291
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "case_id": "movie_dinner_chengdu",
+      "description": "Two-stop movie and dinner route from a public test origin.",
+      "tags": ["full", "scenario:date", "region:chengdu_jinjiang"],
+      "default_repetitions": 3,
+      "request": {
+        "message": "安排一次看电影，再找一家适合晚餐的餐厅。",
+        "city": "成都",
+        "district": "锦江区",
+        "start_time": "15:00",
+        "duration_hours": 5,
+        "group_type": "date",
+        "origin_longitude": 104.0665,
+        "origin_latitude": 30.5723
+      }
+    }
+  ]
+}

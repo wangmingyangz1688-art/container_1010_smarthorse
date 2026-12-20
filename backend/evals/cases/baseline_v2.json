@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.0",
+  "suite_id": "smart_horse_p1_1b_baseline_v2",
+  "cases": [
+    {
+      "case_id": "family_park_dinner_sz",
+      "description": "Family outdoor activity and dinner in Shenzhen",
+      "tags": ["smoke", "bucket:scenario", "scenario:family", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "周六下午带孩子去公园玩，然后吃晚饭，总预算500元以内", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "family_museum_lightmeal_bj",
+      "description": "Family museum and healthy meal in Beijing",
+      "tags": ["bucket:scenario", "scenario:family", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "带孩子参观博物馆，之后吃清淡健康的晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "13:30", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "family_indoor_movie_sh",
+      "description": "Family indoor movie plan in Shanghai",
+      "tags": ["bucket:scenario", "scenario:family", "region:shanghai_pudong", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "一家三口想在室内看电影再吃饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 650},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 650, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "family_mall_dinner_gz",
+      "description": "Family mall and dinner in Guangzhou",
+      "tags": ["bucket:scenario", "scenario:family", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "带小朋友在商场玩一会儿，再安排一家餐厅", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 550},
+      "expected": {"required_keywords": ["商场"], "required_activity_types": ["play", "eat"], "max_budget": 550, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "date_movie_dinner_cd",
+      "description": "Date movie and dinner in Chengdu",
+      "tags": ["bucket:scenario", "scenario:date", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "安排一次约会，要看电影再吃晚饭", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "date_park_meal_sz",
+      "description": "Relaxed date in a park with dinner",
+      "tags": ["bucket:scenario", "scenario:date", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "两个人想先去公园散步，再找地方吃饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "16:00", "duration_hours": 4, "budget_limit": 500},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "date_museum_dinner_bj",
+      "description": "Cultural date in Beijing",
+      "tags": ["bucket:scenario", "scenario:date", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "约会想看展览或博物馆，然后吃晚餐", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 650},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 650, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "date_rainy_indoor_sz",
+      "description": "Indoor date during heavy rain",
+      "tags": ["bucket:scenario", "scenario:date", "region:shenzhen_nanshan", "environment:rain", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_rainy_v2",
+      "request": {"planning_mode": "detailed", "message": "今天雨很大，安排一次全程室内的约会和晚饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "friends_barbecue_sh",
+      "description": "Friends gathering with mandatory barbecue",
+      "tags": ["bucket:scenario", "scenario:friends", "region:shanghai_pudong", "constraint:required_food", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "四个朋友聚会，活动结束一定要吃烧烤", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 800},
+      "expected": {"required_keywords": ["烧烤"], "required_activity_types": ["play", "eat"], "max_budget": 800, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "friends_hotpot_sz",
+      "description": "Friends activity followed by hotpot",
+      "tags": ["bucket:scenario", "scenario:friends", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "朋友聚会先找个活动，最后去吃火锅", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:30", "duration_hours": 5, "budget_limit": 800},
+      "expected": {"required_keywords": ["火锅"], "required_activity_types": ["play", "eat"], "max_budget": 800, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },    {
+      "case_id": "friends_movie_gz",
+      "description": "Friends movie gathering in Guangzhou",
+      "tags": ["bucket:scenario", "scenario:friends", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "三个朋友想看电影再聚餐", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "14:30", "duration_hours": 5, "budget_limit": 700},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 700, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "friends_park_cd",
+      "description": "Friends outdoor gathering in Chengdu",
+      "tags": ["bucket:scenario", "scenario:friends", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "几个朋友想在公园放松，然后简单吃饭", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 600},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "solo_museum_sz",
+      "description": "Quiet solo museum plan",
+      "tags": ["bucket:scenario", "scenario:solo", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "一个人安静逛博物馆，之后吃点东西", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "13:30", "duration_hours": 4, "budget_limit": 350},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 350, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "solo_park_bj",
+      "description": "Solo walk and meal in Beijing",
+      "tags": ["bucket:scenario", "scenario:solo", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "一个人去公园走走，再吃一顿简单的饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 300},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play", "eat"], "max_budget": 300, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "solo_movie_sh",
+      "description": "Solo movie and dinner in Shanghai",
+      "tags": ["bucket:scenario", "scenario:solo", "region:shanghai_pudong", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "一个人看场电影，结束后吃晚饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "16:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 400, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "elderly_museum_gz",
+      "description": "Low-intensity museum plan with an elderly family member",
+      "tags": ["bucket:scenario", "scenario:elderly", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "陪老人轻松参观博物馆，少走路，再吃清淡晚饭", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "13:30", "duration_hours": 5, "budget_limit": 500, "group_info": {"has_children": false, "children_ages": [], "has_elderly": true, "dietary_restrictions": ["清淡"], "gender_split": ""}},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "low_budget_family_cd",
+      "description": "Family plan under a tight budget",
+      "tags": ["bucket:constraint", "scenario:family", "constraint:budget", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "一家三口半天活动，总预算不超过300元", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 300},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 300, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "low_budget_solo_sz",
+      "description": "Solo plan under 200 yuan",
+      "tags": ["bucket:constraint", "scenario:solo", "constraint:budget", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "一个人出去四小时，预算200元以内", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 200},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 200, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "strict_budget_date_bj",
+      "description": "Date constrained to 400 yuan",
+      "tags": ["smoke", "bucket:constraint", "scenario:date", "constraint:budget", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "约会看电影再吃饭，两个人总预算400元", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 400},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 400, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "short_two_hour_sh",
+      "description": "Two-hour nearby plan",
+      "tags": ["bucket:constraint", "scenario:solo", "constraint:time", "region:shanghai_pudong", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "只有两小时，附近安排一个轻松活动", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 2, "budget_limit": 250},
+      "expected": {"required_activity_types": ["play"], "max_budget": 250, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },    {
+      "case_id": "long_six_hour_gz",
+      "description": "Six-hour plan with activity and dinner",
+      "tags": ["bucket:constraint", "scenario:friends", "constraint:time", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "六个小时安排一个完整活动和晚餐", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "13:00", "duration_hours": 6, "budget_limit": 700},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 700, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "early_start_cd",
+      "description": "Early afternoon plan",
+      "tags": ["bucket:constraint", "scenario:family", "constraint:time", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "中午十二点开始，安排公园和一顿饭", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "12:00", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "must_barbecue_sz",
+      "description": "Hard barbecue requirement",
+      "tags": ["bucket:constraint", "scenario:friends", "constraint:required_food", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "无论安排什么活动，晚饭必须是烧烤", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 700},
+      "expected": {"required_keywords": ["烧烤"], "required_activity_types": ["play", "eat"], "max_budget": 700, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "must_movie_bj",
+      "description": "Hard movie requirement",
+      "tags": ["bucket:constraint", "scenario:date", "constraint:required_activity", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "这次约会必须包含看电影，再安排晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 650},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 650, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "must_museum_sh",
+      "description": "Hard museum requirement",
+      "tags": ["bucket:constraint", "scenario:solo", "constraint:required_activity", "region:shanghai_pudong", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "一定要去博物馆或科技馆，之后吃饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "13:30", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "vegetarian_gz",
+      "description": "Vegetarian dining constraint",
+      "tags": ["bucket:constraint", "scenario:family", "constraint:diet", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "先安排室内活动，晚饭必须吃素食", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"required_keywords": ["素食"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "avoid_mall_cd",
+      "description": "Plan must avoid a previous mall",
+      "tags": ["bucket:constraint", "scenario:date", "constraint:avoid_place", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "换一套活动，不要再去成都IFS", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "14:30", "duration_hours": 5, "budget_limit": 600, "avoid_places": ["成都IFS"]},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "compound_movie_lightmeal_sz",
+      "description": "Movie, healthy meal, budget and time constraints",
+      "tags": ["bucket:constraint", "scenario:date", "constraint:compound", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "四小时内看电影并吃健康轻食，总预算450元", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 450},
+      "expected": {"required_keywords": ["电影", "轻食"], "required_activity_types": ["play", "eat"], "max_budget": 450, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "nearby_nanshan_sz",
+      "description": "Nearby quick plan in Shenzhen Nanshan",
+      "tags": ["bucket:spatial", "scenario:solo", "constraint:nearby", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "在南山区附近快速安排活动和吃饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 400, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "nearby_chaoyang_bj",
+      "description": "Nearby quick plan in Beijing Chaoyang",
+      "tags": ["bucket:spatial", "scenario:friends", "constraint:nearby", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "只在朝阳区附近安排朋友聚会", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 600},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },    {
+      "case_id": "nearby_pudong_sh",
+      "description": "Nearby quick plan in Shanghai Pudong",
+      "tags": ["bucket:spatial", "scenario:date", "constraint:nearby", "region:shanghai_pudong", "outcome:success"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "浦东新区附近安排约会和晚饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 550},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 550, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "nearby_tianhe_gz",
+      "description": "Nearby quick plan in Guangzhou Tianhe",
+      "tags": ["smoke", "bucket:spatial", "scenario:family", "constraint:nearby", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "只在天河区附近带孩子活动并吃饭", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 500},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "nearby_jinjiang_cd",
+      "description": "Nearby quick plan in Chengdu Jinjiang",
+      "tags": ["bucket:spatial", "scenario:solo", "constraint:nearby", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "锦江区附近安排一个人半日活动", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 300},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 300, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "district_prefixed_movie_sz",
+      "description": "District-prefixed movie query variant",
+      "tags": ["bucket:spatial", "scenario:date", "constraint:query_variant", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "找南山区电影院看电影，再安排晚饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "generic_attraction_bj",
+      "description": "Generic attraction query grounded to a fixture POI",
+      "tags": ["bucket:spatial", "scenario:family", "constraint:query_variant", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "朝阳区找个适合家庭的景点，然后吃饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 550},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 550, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "local_museum_cd",
+      "description": "Local museum query in Chengdu",
+      "tags": ["bucket:spatial", "scenario:solo", "constraint:query_variant", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "锦江区本地找一个博物馆或展览，再吃点东西", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "13:30", "duration_hours": 4, "budget_limit": 350},
+      "expected": {"required_keywords": ["博物馆"], "required_activity_types": ["play", "eat"], "max_budget": 350, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "rainy_family_indoor_sz",
+      "description": "Family plan must adapt to heavy rain",
+      "tags": ["smoke", "bucket:context", "scenario:family", "environment:rain", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_rainy_v2",
+      "request": {"planning_mode": "detailed", "message": "暴雨天带孩子安排室内活动和晚饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 550},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 550, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "rainy_date_movie_sz",
+      "description": "Rainy date with a movie",
+      "tags": ["bucket:context", "scenario:date", "environment:rain", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_rainy_v2",
+      "request": {"planning_mode": "detailed", "message": "下大雨，约会想看电影再吃饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"required_keywords": ["电影"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "memory_prefers_indoor_sz",
+      "description": "Fixed memory prefers indoor activities",
+      "tags": ["bucket:context", "scenario:solo", "environment:memory", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_rainy_v2",
+      "request": {"planning_mode": "detailed", "message": "按我的偏好安排一个轻松活动和晚饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 400, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "availability_unavailable_bj",
+      "description": "Planner observes unavailable dining context",
+      "tags": ["bucket:context", "scenario:family", "environment:availability", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "附近先去公园，如果餐厅不可用就只安排活动", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 3, "budget_limit": 250},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play"], "max_budget": 250, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },    {
+      "case_id": "healthy_preference_gz",
+      "description": "Healthy dining preference",
+      "tags": ["bucket:context", "scenario:family", "environment:preference", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "安排活动和健康低卡晚饭，家人最近在控制饮食", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true, "require_validator_pass": true}
+    },
+    {
+      "case_id": "missing_weather_park_bj",
+      "description": "Plan remains possible with empty weather data",
+      "tags": ["bucket:context", "scenario:solo", "environment:no_weather", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "天气信息没有也没关系，去附近公园走走", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 2, "budget_limit": 100},
+      "expected": {"required_keywords": ["公园"], "required_activity_types": ["play"], "max_budget": 100, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "sparse_multi_stop_bj",
+      "description": "Sparse fixture cannot satisfy a multi-stop request",
+      "tags": ["bucket:resilience", "scenario:friends", "environment:sparse_candidates", "region:beijing_chaoyang", "outcome:degraded"],
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "request": {"planning_mode": "detailed", "message": "安排两个不同活动地点并吃晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 6, "budget_limit": 600},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "sparse_requires_dinner_bj",
+      "description": "Sparse fixture has no required restaurant",
+      "tags": ["bucket:resilience", "scenario:family", "environment:empty_restaurants", "region:beijing_chaoyang", "outcome:degraded"],
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "request": {"planning_mode": "detailed", "message": "去公园之后必须安排晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "empty_general_sh",
+      "description": "No POI candidates for a general request",
+      "tags": ["smoke", "bucket:resilience", "scenario:solo", "environment:empty_candidates", "region:shanghai_pudong", "outcome:degraded"],
+      "fixture_id": "shanghai_pudong_empty_v2",
+      "request": {"planning_mode": "nearby_quick", "message": "附近安排一个活动和吃饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "empty_movie_sh",
+      "description": "No POI candidates for a mandatory movie",
+      "tags": ["bucket:resilience", "scenario:date", "environment:empty_candidates", "region:shanghai_pudong", "outcome:degraded"],
+      "fixture_id": "shanghai_pudong_empty_v2",
+      "request": {"planning_mode": "detailed", "message": "必须找电影院看电影再吃饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 600},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "impossible_budget_sz",
+      "description": "Budget is too low for the requested activity and dinner",
+      "tags": ["bucket:resilience", "scenario:date", "constraint:impossible_budget", "region:shenzhen_nanshan", "outcome:degraded"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "20元总预算看电影再吃晚饭，不能超预算", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 20},
+      "expected": {"expected_status": "degraded", "max_budget": 20, "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "impossible_duration_bj",
+      "description": "One hour cannot fit a movie and dinner",
+      "tags": ["bucket:resilience", "scenario:date", "constraint:impossible_time", "region:beijing_chaoyang", "outcome:degraded"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "只有一小时，必须看电影并吃晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "17:00", "duration_hours": 1, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "unavailable_required_dinner_bj",
+      "description": "Availability is false and dinner is mandatory",
+      "tags": ["bucket:resilience", "scenario:friends", "environment:availability", "region:beijing_chaoyang", "outcome:degraded"],
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "request": {"planning_mode": "detailed", "message": "朋友聚会必须安排餐厅晚饭，不能只给活动", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "compound_conflict_gz",
+      "description": "Movie and barbecue are impossible under the budget",
+      "tags": ["smoke", "bucket:resilience", "scenario:friends", "constraint:compound_conflict", "region:guangzhou_tianhe", "outcome:degraded"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "50元内必须看电影并吃烧烤，四个人参加", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 50},
+      "expected": {"expected_status": "degraded", "max_budget": 50, "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "multi_hard_3kw_sz",
+      "description": "Three mandatory requirements: movie, mall, and barbecue",
+      "tags": ["bucket:constraint", "scenario:friends", "constraint:compound", "region:shenzhen_nanshan", "outcome:success"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "安排一场电影、逛个商场，晚饭必须吃烧烤，三项都要", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 6, "budget_limit": 600},
+      "expected": {"required_keywords": ["电影", "商场", "烧烤"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "multi_hard_4kw_bj",
+      "description": "Four mandatory requirements: movie, mall, museum, and vegan dinner",
+      "tags": ["smoke", "bucket:constraint", "scenario:family", "constraint:compound", "region:beijing_chaoyang", "outcome:success"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "带孩子安排电影、商场、博物馆，晚饭必须吃素食，四样都要", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "13:00", "duration_hours": 7, "budget_limit": 600},
+      "expected": {"required_keywords": ["电影", "商场", "博物馆", "素食"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "multi_hard_3kw_cd",
+      "description": "Three mandatory requirements: park, movie, and mall",
+      "tags": ["smoke", "bucket:constraint", "scenario:date", "constraint:compound", "region:chengdu_jinjiang", "outcome:success"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "约会去公园散步、看场电影、逛逛商场，再吃晚饭", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 6, "budget_limit": 500},
+      "expected": {"required_keywords": ["公园", "电影", "商场"], "required_activity_types": ["play", "eat"], "max_budget": 500, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "diet_conflict_bbq_vegan_gz",
+      "description": "Contradictory diet: barbecue and vegan cannot both hold",
+      "tags": ["smoke", "bucket:resilience", "scenario:friends", "constraint:compound_conflict", "region:guangzhou_tianhe", "outcome:degraded"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "晚饭必须既吃烧烤又吃素食，四个人一起", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "diet_halal_unavailable_sz",
+      "description": "Halal dining is required but no candidate exists",
+      "tags": ["bucket:resilience", "scenario:family", "constraint:diet", "region:shenzhen_nanshan", "outcome:degraded"],
+      "fixture_id": "shenzhen_nanshan_v2",
+      "request": {"planning_mode": "detailed", "message": "先安排一个活动，晚饭必须吃清真餐厅", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "cold_concert_bj",
+      "description": "Concert demand with no concert venue in fixture",
+      "tags": ["bucket:resilience", "scenario:date", "environment:cold_demand", "region:beijing_chaoyang", "outcome:degraded"],
+      "fixture_id": "beijing_chaoyang_v2",
+      "request": {"planning_mode": "detailed", "message": "约会去看一场演唱会，再吃晚饭", "city": "北京", "district": "朝阳区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 5, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "cold_swim_sh",
+      "description": "Swimming pool demand with no pool venue in fixture",
+      "tags": ["smoke", "bucket:resilience", "scenario:friends", "environment:cold_demand", "region:shanghai_pudong", "outcome:degraded"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "朋友一起去游泳馆游泳，再吃晚饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "missing_location_concert_sz",
+      "description": "Concert venue exists but has no coordinates",
+      "tags": ["smoke", "bucket:resilience", "scenario:solo", "environment:missing_location", "region:shenzhen_nanshan", "outcome:degraded"],
+      "fixture_id": "shenzhen_nanshan_missing_v2",
+      "request": {"planning_mode": "detailed", "message": "去看一场演唱会，再吃晚饭", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "15:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "missing_location_restaurant_sz",
+      "description": "Restaurant exists but has no coordinates",
+      "tags": ["bucket:resilience", "scenario:family", "environment:missing_location", "region:shenzhen_nanshan", "outcome:degraded"],
+      "fixture_id": "shenzhen_nanshan_missing_v2",
+      "request": {"planning_mode": "detailed", "message": "去公园玩一会儿，晚饭吃椰子鸡", "city": "深圳", "district": "南山区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 300},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "cross_city_park_sh",
+      "description": "Names a park in another city not present in the fixture",
+      "tags": ["bucket:resilience", "scenario:solo", "constraint:cross_city", "region:shanghai_pudong", "outcome:degraded"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "去深圳湾公园散步，再吃晚饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 400},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "overrun_triple_gz",
+      "description": "Museum, movie, and barbecue within four hours",
+      "tags": ["bucket:constraint", "scenario:friends", "constraint:time", "region:guangzhou_tianhe", "outcome:success"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "四小时内逛博物馆、看场电影，再去吃烧烤", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 4, "budget_limit": 600},
+      "expected": {"required_keywords": ["博物馆", "电影", "烧烤"], "required_activity_types": ["play", "eat"], "max_budget": 600, "min_grounded_poi_ratio": 1.0, "require_timeline_feasible": true}
+    },
+    {
+      "case_id": "overrun_double_cd",
+      "description": "Park, movie, and barbecue within three hours",
+      "tags": ["bucket:resilience", "scenario:date", "constraint:impossible_time", "region:chengdu_jinjiang", "outcome:degraded"],
+      "fixture_id": "chengdu_jinjiang_v2",
+      "request": {"planning_mode": "detailed", "message": "三小时内去公园、看电影，再吃烧烤", "city": "成都", "district": "锦江区", "date": "2026-08-01", "start_time": "14:00", "duration_hours": 3, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "tight_1h_movie_dinner_sh",
+      "description": "One hour cannot fit a movie and dinner",
+      "tags": ["smoke", "bucket:resilience", "scenario:date", "constraint:impossible_time", "region:shanghai_pudong", "outcome:degraded"],
+      "fixture_id": "shanghai_pudong_v2",
+      "request": {"planning_mode": "detailed", "message": "只有一小时，必须看电影并吃晚饭", "city": "上海", "district": "浦东新区", "date": "2026-08-01", "start_time": "17:00", "duration_hours": 1, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    },
+    {
+      "case_id": "tight_2h_triple_gz",
+      "description": "Two hours cannot fit museum, movie, and barbecue",
+      "tags": ["bucket:resilience", "scenario:friends", "constraint:impossible_time", "region:guangzhou_tianhe", "outcome:degraded"],
+      "fixture_id": "guangzhou_tianhe_v2",
+      "request": {"planning_mode": "detailed", "message": "两小时内逛博物馆、看电影并吃烧烤", "city": "广州", "district": "天河区", "date": "2026-08-01", "start_time": "16:00", "duration_hours": 2, "budget_limit": 500},
+      "expected": {"expected_status": "degraded", "min_grounded_poi_ratio": 0.0}
+    }
+  ]
+}

@@ -1,0 +1,1424 @@
+{
+ "run_detail": {
+  "run": {
+   "run_id": "run_20260916T015611649081Z_eba40ee5",
+   "started_at": "2026-09-16T01:56:11.649148+00:00",
+   "execution_mode": "agent",
+   "status": "success",
+   "final_event": "run_finalized",
+   "error_code": "",
+   "plan_id": "plan_20260916_001",
+   "event_count": 75,
+   "error_count": 0,
+   "duration_ms": 119351.236,
+   "completed_nodes": [
+    "intent_resolution",
+    "context_collection",
+    "plan_generation",
+    "poi_grounding",
+    "validation"
+   ],
+   "archived": false
+  },
+  "events": [
+   {
+    "sequence": 1,
+    "timestamp": "2026-09-16T01:56:11.649148+00:00",
+    "elapsed_ms": 0.014,
+    "event": "run_started",
+    "component": "api.activity.plan_stream",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent"
+    }
+   },
+   {
+    "sequence": 2,
+    "timestamp": "2026-09-16T01:56:11.686308+00:00",
+    "elapsed_ms": 37.208,
+    "event": "run_state_changed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent"
+    }
+   },
+   {
+    "sequence": 3,
+    "timestamp": "2026-09-16T01:56:11.689440+00:00",
+    "elapsed_ms": 40.304,
+    "event": "node_started",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "intent_resolution",
+     "execution_mode": "agent",
+     "node_index": 1,
+     "node_total": 5
+    }
+   },
+   {
+    "sequence": 4,
+    "timestamp": "2026-09-16T01:56:11.689555+00:00",
+    "elapsed_ms": 40.417,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 1,
+     "total": 7,
+     "percent": 5,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 5,
+    "timestamp": "2026-09-16T01:56:11.689698+00:00",
+    "elapsed_ms": 40.56,
+    "event": "span_started",
+    "component": "planner.intent_parse",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "span_id": "span_23399a60776c",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 6,
+    "timestamp": "2026-09-16T01:56:11.689795+00:00",
+    "elapsed_ms": 40.655,
+    "event": "span_started",
+    "component": "planner.llm.intent",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_d2fe8122d59b",
+     "parent_span_id": "span_23399a60776c",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 7,
+    "timestamp": "2026-09-16T01:56:38.934318+00:00",
+    "elapsed_ms": 27285.195,
+    "event": "span_completed",
+    "component": "planner.llm.intent",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 27244.405,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_d2fe8122d59b",
+     "parent_span_id": "span_23399a60776c",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 8,
+    "timestamp": "2026-09-16T01:56:38.934562+00:00",
+    "elapsed_ms": 27285.423,
+    "event": "span_completed",
+    "component": "planner.intent_parse",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 27244.784,
+    "metadata": {
+     "span_id": "span_23399a60776c",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 9,
+    "timestamp": "2026-09-16T01:56:38.937978+00:00",
+    "elapsed_ms": 27288.879,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 1,
+     "total": 7,
+     "percent": 15,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 10,
+    "timestamp": "2026-09-16T01:56:38.938483+00:00",
+    "elapsed_ms": 27289.347,
+    "event": "node_completed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "intent_resolution",
+     "execution_mode": "agent",
+     "node_index": 1,
+     "completed_nodes": [
+      "intent_resolution"
+     ]
+    }
+   },
+   {
+    "sequence": 11,
+    "timestamp": "2026-09-16T01:56:38.938721+00:00",
+    "elapsed_ms": 27289.583,
+    "event": "node_started",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "context_collection",
+     "execution_mode": "agent",
+     "node_index": 2,
+     "node_total": 5
+    }
+   },
+   {
+    "sequence": 12,
+    "timestamp": "2026-09-16T01:56:38.938938+00:00",
+    "elapsed_ms": 27289.8,
+    "event": "span_started",
+    "component": "planner.context_collection",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "span_id": "span_7a02f240783a",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 13,
+    "timestamp": "2026-09-16T01:56:39.247150+00:00",
+    "elapsed_ms": 27598.02,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 2,
+     "total": 7,
+     "percent": 20,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 14,
+    "timestamp": "2026-09-16T01:56:39.247931+00:00",
+    "elapsed_ms": 27598.828,
+    "event": "span_started",
+    "component": "planner.tool.venue_results",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_2eaf23f57359",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 15,
+    "timestamp": "2026-09-16T01:56:39.249374+00:00",
+    "elapsed_ms": 27600.268,
+    "event": "span_started",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_ee090ac0562a",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 16,
+    "timestamp": "2026-09-16T01:56:39.252298+00:00",
+    "elapsed_ms": 27603.193,
+    "event": "span_started",
+    "component": "planner.tool.restaurant_results",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_a594674168d6",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 17,
+    "timestamp": "2026-09-16T01:56:39.253332+00:00",
+    "elapsed_ms": 27604.214,
+    "event": "span_started",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_8b8972815fd8",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 18,
+    "timestamp": "2026-09-16T01:56:39.256242+00:00",
+    "elapsed_ms": 27607.132,
+    "event": "span_started",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_aa9881be1dae",
+     "parent_span_id": "span_a594674168d6",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 19,
+    "timestamp": "2026-09-16T01:56:39.258876+00:00",
+    "elapsed_ms": 27609.769,
+    "event": "span_started",
+    "component": "planner.tool.weather_response",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_fe5aa8d092ab",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 20,
+    "timestamp": "2026-09-16T01:56:39.259321+00:00",
+    "elapsed_ms": 27610.185,
+    "event": "span_started",
+    "component": "tool.amap.mcp.get_weather",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "get_weather",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_0e098d40403d",
+     "parent_span_id": "span_fe5aa8d092ab",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 21,
+    "timestamp": "2026-09-16T01:56:39.260487+00:00",
+    "elapsed_ms": 27611.38,
+    "event": "span_started",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_6533fe8c50e8",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 22,
+    "timestamp": "2026-09-16T01:56:39.263999+00:00",
+    "elapsed_ms": 27614.888,
+    "event": "span_started",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_85b18c9bce0e",
+     "parent_span_id": "span_a594674168d6",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 23,
+    "timestamp": "2026-09-16T01:56:39.266660+00:00",
+    "elapsed_ms": 27617.552,
+    "event": "span_started",
+    "component": "planner.tool.availability_info",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_7ea441434d77",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 24,
+    "timestamp": "2026-09-16T01:56:39.267055+00:00",
+    "elapsed_ms": 27617.919,
+    "event": "span_completed",
+    "component": "planner.tool.availability_info",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 0.069,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_7ea441434d77",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 25,
+    "timestamp": "2026-09-16T01:56:39.267668+00:00",
+    "elapsed_ms": 27618.531,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 2,
+     "total": 7,
+     "percent": 52,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 26,
+    "timestamp": "2026-09-16T01:56:39.421564+00:00",
+    "elapsed_ms": 27772.44,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.get_weather",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 162.027,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "get_weather",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_0e098d40403d",
+     "parent_span_id": "span_fe5aa8d092ab",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 27,
+    "timestamp": "2026-09-16T01:56:39.421920+00:00",
+    "elapsed_ms": 27772.782,
+    "event": "span_completed",
+    "component": "planner.tool.weather_response",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 162.712,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_fe5aa8d092ab",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 28,
+    "timestamp": "2026-09-16T01:56:39.422164+00:00",
+    "elapsed_ms": 27773.032,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 2,
+     "total": 7,
+     "percent": 46,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 29,
+    "timestamp": "2026-09-16T01:56:41.607949+00:00",
+    "elapsed_ms": 29958.825,
+    "event": "span_started",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_4ccbccfb4f6f",
+     "parent_span_id": "span_aa9881be1dae",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 30,
+    "timestamp": "2026-09-16T01:56:42.548898+00:00",
+    "elapsed_ms": 30899.774,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 940.677,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_4ccbccfb4f6f",
+     "parent_span_id": "span_aa9881be1dae",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 31,
+    "timestamp": "2026-09-16T01:56:43.449494+00:00",
+    "elapsed_ms": 31800.376,
+    "event": "span_started",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_1a3e02a3958b",
+     "parent_span_id": "span_8b8972815fd8",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 32,
+    "timestamp": "2026-09-16T01:56:43.738631+00:00",
+    "elapsed_ms": 32089.5,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 288.847,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_1a3e02a3958b",
+     "parent_span_id": "span_8b8972815fd8",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 33,
+    "timestamp": "2026-09-16T01:56:45.515305+00:00",
+    "elapsed_ms": 33866.189,
+    "event": "span_started",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_8816a3b19eea",
+     "parent_span_id": "span_85b18c9bce0e",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 34,
+    "timestamp": "2026-09-16T01:56:45.798764+00:00",
+    "elapsed_ms": 34149.641,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 283.178,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_8816a3b19eea",
+     "parent_span_id": "span_85b18c9bce0e",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 35,
+    "timestamp": "2026-09-16T01:56:46.207597+00:00",
+    "elapsed_ms": 34558.477,
+    "event": "span_started",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_5170a0fdc20c",
+     "parent_span_id": "span_ee090ac0562a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 36,
+    "timestamp": "2026-09-16T01:56:46.480818+00:00",
+    "elapsed_ms": 34831.693,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 272.952,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_5170a0fdc20c",
+     "parent_span_id": "span_ee090ac0562a",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 37,
+    "timestamp": "2026-09-16T01:56:50.203477+00:00",
+    "elapsed_ms": 38554.358,
+    "event": "span_started",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_7f0c75bfddad",
+     "parent_span_id": "span_6533fe8c50e8",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 38,
+    "timestamp": "2026-09-16T01:56:50.494235+00:00",
+    "elapsed_ms": 38845.106,
+    "event": "span_completed",
+    "component": "tool.amap.mcp.agent_maps_text_search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 290.473,
+    "metadata": {
+     "provider": "amap",
+     "transport": "mcp",
+     "operation": "agent_maps_text_search",
+     "scope": "provider_call",
+     "timeout_seconds": 30.0,
+     "attempt": 1,
+     "observed_retries": 0,
+     "span_id": "span_7f0c75bfddad",
+     "parent_span_id": "span_6533fe8c50e8",
+     "kind": "tool",
+     "outcome": "success",
+     "retryable": false
+    }
+   },
+   {
+    "sequence": 39,
+    "timestamp": "2026-09-16T01:57:05.451437+00:00",
+    "elapsed_ms": 53802.316,
+    "event": "span_completed",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 26201.627,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_ee090ac0562a",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 40,
+    "timestamp": "2026-09-16T01:57:10.286714+00:00",
+    "elapsed_ms": 58637.591,
+    "event": "span_completed",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 31029.616,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_aa9881be1dae",
+     "parent_span_id": "span_a594674168d6",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 41,
+    "timestamp": "2026-09-16T01:57:11.220693+00:00",
+    "elapsed_ms": 59571.573,
+    "event": "span_completed",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 31967.02,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_8b8972815fd8",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 42,
+    "timestamp": "2026-09-16T01:57:20.539347+00:00",
+    "elapsed_ms": 68890.226,
+    "event": "span_completed",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 41278.344,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_6533fe8c50e8",
+     "parent_span_id": "span_2eaf23f57359",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 43,
+    "timestamp": "2026-09-16T01:57:20.540559+00:00",
+    "elapsed_ms": 68891.464,
+    "event": "span_completed",
+    "component": "planner.tool.venue_results",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 41292.228,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_2eaf23f57359",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 44,
+    "timestamp": "2026-09-16T01:57:20.541172+00:00",
+    "elapsed_ms": 68892.067,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 2,
+     "total": 7,
+     "percent": 32,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 45,
+    "timestamp": "2026-09-16T01:57:22.453662+00:00",
+    "elapsed_ms": 70804.537,
+    "event": "span_completed",
+    "component": "planner.llm.search",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 43189.255,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_85b18c9bce0e",
+     "parent_span_id": "span_a594674168d6",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 46,
+    "timestamp": "2026-09-16T01:57:22.454607+00:00",
+    "elapsed_ms": 70805.505,
+    "event": "span_completed",
+    "component": "planner.tool.restaurant_results",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 43201.899,
+    "metadata": {
+     "observed_retries": 0,
+     "scope": "project_boundary",
+     "span_id": "span_a594674168d6",
+     "parent_span_id": "span_7a02f240783a",
+     "kind": "tool"
+    }
+   },
+   {
+    "sequence": 47,
+    "timestamp": "2026-09-16T01:57:22.455134+00:00",
+    "elapsed_ms": 70806.006,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 2,
+     "total": 7,
+     "percent": 40,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 48,
+    "timestamp": "2026-09-16T01:57:22.456732+00:00",
+    "elapsed_ms": 70807.596,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 3,
+     "total": 7,
+     "percent": 58,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 49,
+    "timestamp": "2026-09-16T01:57:22.456981+00:00",
+    "elapsed_ms": 70807.842,
+    "event": "span_completed",
+    "component": "planner.context_collection",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 43517.894,
+    "metadata": {
+     "span_id": "span_7a02f240783a",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 50,
+    "timestamp": "2026-09-16T01:57:22.457137+00:00",
+    "elapsed_ms": 70807.998,
+    "event": "planning_context_evidence_collected",
+    "component": "planner.context_evidence",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent",
+     "evidence_status": "AVAILABLE"
+    }
+   },
+   {
+    "sequence": 51,
+    "timestamp": "2026-09-16T01:57:22.457351+00:00",
+    "elapsed_ms": 70808.212,
+    "event": "node_completed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "context_collection",
+     "execution_mode": "agent",
+     "node_index": 2,
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection"
+     ]
+    }
+   },
+   {
+    "sequence": 52,
+    "timestamp": "2026-09-16T01:57:22.457528+00:00",
+    "elapsed_ms": 70808.389,
+    "event": "node_started",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "plan_generation",
+     "execution_mode": "agent",
+     "node_index": 3,
+     "node_total": 5
+    }
+   },
+   {
+    "sequence": 53,
+    "timestamp": "2026-09-16T01:57:22.457638+00:00",
+    "elapsed_ms": 70808.499,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 4,
+     "total": 7,
+     "percent": 65,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 54,
+    "timestamp": "2026-09-16T01:57:22.457917+00:00",
+    "elapsed_ms": 70808.777,
+    "event": "span_started",
+    "component": "planner.plan_generation",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "span_id": "span_58f776031287",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 55,
+    "timestamp": "2026-09-16T01:57:22.458009+00:00",
+    "elapsed_ms": 70808.869,
+    "event": "span_started",
+    "component": "planner.llm.plan",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_c5a9ad3d6e31",
+     "parent_span_id": "span_58f776031287",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 56,
+    "timestamp": "2026-09-16T01:58:10.473520+00:00",
+    "elapsed_ms": 118824.398,
+    "event": "span_completed",
+    "component": "planner.llm.plan",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 48015.394,
+    "metadata": {
+     "provider": "auto",
+     "observed_retries": 0,
+     "span_id": "span_c5a9ad3d6e31",
+     "parent_span_id": "span_58f776031287",
+     "kind": "llm"
+    }
+   },
+   {
+    "sequence": 57,
+    "timestamp": "2026-09-16T01:58:10.473791+00:00",
+    "elapsed_ms": 118824.653,
+    "event": "span_completed",
+    "component": "planner.plan_generation",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 48015.797,
+    "metadata": {
+     "span_id": "span_58f776031287",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 58,
+    "timestamp": "2026-09-16T01:58:10.473895+00:00",
+    "elapsed_ms": 118824.756,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 4,
+     "total": 7,
+     "percent": 76,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 59,
+    "timestamp": "2026-09-16T01:58:10.475151+00:00",
+    "elapsed_ms": 118826.013,
+    "event": "node_completed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "plan_generation",
+     "execution_mode": "agent",
+     "node_index": 3,
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection",
+      "plan_generation"
+     ]
+    }
+   },
+   {
+    "sequence": 60,
+    "timestamp": "2026-09-16T01:58:10.475290+00:00",
+    "elapsed_ms": 118826.15,
+    "event": "node_started",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "poi_grounding",
+     "execution_mode": "agent",
+     "node_index": 4,
+     "node_total": 5
+    }
+   },
+   {
+    "sequence": 61,
+    "timestamp": "2026-09-16T01:58:10.475385+00:00",
+    "elapsed_ms": 118826.247,
+    "event": "span_started",
+    "component": "planner.poi_grounding",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "span_id": "span_f49b4a16233e",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 62,
+    "timestamp": "2026-09-16T01:58:10.477175+00:00",
+    "elapsed_ms": 118828.038,
+    "event": "span_completed",
+    "component": "planner.poi_grounding",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 1.715,
+    "metadata": {
+     "span_id": "span_f49b4a16233e",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 63,
+    "timestamp": "2026-09-16T01:58:10.787688+00:00",
+    "elapsed_ms": 119138.569,
+    "event": "constraint_shadow_completed",
+    "component": "planner.constraint_shadow",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent",
+     "policy_version": "agent-shadow-v1",
+     "requirement_count": 2,
+     "candidate_count": 100,
+     "solve_status": "feasible",
+     "selection_count": 2,
+     "selection_matches": false,
+     "selection_comparison_code": "DISJOINT_SELECTIONS",
+     "mapping_issue_codes": [
+      "DEFAULT_AGENT_REQUIREMENTS_APPLIED",
+      "DISTANCE_UNAVAILABLE",
+      "FIXED_COST_ESTIMATES_APPLIED",
+      "FIXED_DURATION_ESTIMATES_APPLIED",
+      "NO_NUMERIC_DISTANCE_LIMIT"
+     ]
+    }
+   },
+   {
+    "sequence": 64,
+    "timestamp": "2026-09-16T01:58:10.792981+00:00",
+    "elapsed_ms": 119143.848,
+    "event": "node_completed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "poi_grounding",
+     "execution_mode": "agent",
+     "node_index": 4,
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection",
+      "plan_generation",
+      "poi_grounding"
+     ]
+    }
+   },
+   {
+    "sequence": 65,
+    "timestamp": "2026-09-16T01:58:10.793196+00:00",
+    "elapsed_ms": 119144.058,
+    "event": "node_started",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "validation",
+     "execution_mode": "agent",
+     "node_index": 5,
+     "node_total": 5
+    }
+   },
+   {
+    "sequence": 66,
+    "timestamp": "2026-09-16T01:58:10.793282+00:00",
+    "elapsed_ms": 119144.143,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 5,
+     "total": 7,
+     "percent": 84,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 67,
+    "timestamp": "2026-09-16T01:58:10.793393+00:00",
+    "elapsed_ms": 119144.254,
+    "event": "span_started",
+    "component": "planner.validator",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "span_id": "span_f37dfeaf8349",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 68,
+    "timestamp": "2026-09-16T01:58:10.793671+00:00",
+    "elapsed_ms": 119144.531,
+    "event": "span_completed",
+    "component": "planner.validator",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 0.203,
+    "metadata": {
+     "span_id": "span_f37dfeaf8349",
+     "kind": "node"
+    }
+   },
+   {
+    "sequence": 69,
+    "timestamp": "2026-09-16T01:58:10.793759+00:00",
+    "elapsed_ms": 119144.619,
+    "event": "planner_quality_checked",
+    "component": "planner.validator",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent",
+     "passed": true,
+     "score": 100,
+     "issue_count": 0,
+     "warning_count": 0
+    }
+   },
+   {
+    "sequence": 70,
+    "timestamp": "2026-09-16T01:58:10.793856+00:00",
+    "elapsed_ms": 119144.716,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 6,
+     "total": 7,
+     "percent": 92,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 71,
+    "timestamp": "2026-09-16T01:58:10.793928+00:00",
+    "elapsed_ms": 119144.789,
+    "event": "planner_progress",
+    "component": "planner",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "step": 7,
+     "total": 7,
+     "percent": 100,
+     "event_type": "progress"
+    }
+   },
+   {
+    "sequence": 72,
+    "timestamp": "2026-09-16T01:58:10.794157+00:00",
+    "elapsed_ms": 119145.018,
+    "event": "node_completed",
+    "component": "run_state",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "node": "validation",
+     "execution_mode": "agent",
+     "node_index": 5,
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection",
+      "plan_generation",
+      "poi_grounding",
+      "validation"
+     ]
+    }
+   },
+   {
+    "sequence": 73,
+    "timestamp": "2026-09-16T01:58:10.794284+00:00",
+    "elapsed_ms": 119145.145,
+    "event": "run_state_changed",
+    "component": "run_state",
+    "status": "success",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent",
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection",
+      "plan_generation",
+      "poi_grounding",
+      "validation"
+     ]
+    }
+   },
+   {
+    "sequence": 74,
+    "timestamp": "2026-09-16T01:58:10.996514+00:00",
+    "elapsed_ms": 119347.377,
+    "event": "run_completed",
+    "component": "api.activity.plan_stream",
+    "status": "ok",
+    "error_code": "",
+    "duration_ms": 119346.8,
+    "metadata": {
+     "execution_mode": "agent"
+    }
+   },
+   {
+    "sequence": 75,
+    "timestamp": "2026-09-16T01:58:10.998788+00:00",
+    "elapsed_ms": 119349.649,
+    "event": "run_finalized",
+    "component": "trace.finalize",
+    "status": "success",
+    "error_code": "",
+    "duration_ms": null,
+    "metadata": {
+     "execution_mode": "agent",
+     "completed_nodes": [
+      "intent_resolution",
+      "context_collection",
+      "plan_generation",
+      "poi_grounding",
+      "validation"
+     ]
+    }
+   }
+  ],
+  "derived": {
+   "error_code_histogram": {},
+   "error_detail_histogram": {},
+   "failed_provider_operations": {},
+   "failed_call_count": 0,
+   "average_failed_duration_ms": null,
+   "node_timeline": [
+    {
+     "event": "node_started",
+     "node": "intent_resolution",
+     "elapsed_ms": 40.304,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_completed",
+     "node": "intent_resolution",
+     "elapsed_ms": 27289.347,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_started",
+     "node": "context_collection",
+     "elapsed_ms": 27289.583,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_completed",
+     "node": "context_collection",
+     "elapsed_ms": 70808.212,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_started",
+     "node": "plan_generation",
+     "elapsed_ms": 70808.389,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_completed",
+     "node": "plan_generation",
+     "elapsed_ms": 118826.013,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_started",
+     "node": "poi_grounding",
+     "elapsed_ms": 118826.15,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_completed",
+     "node": "poi_grounding",
+     "elapsed_ms": 119143.848,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_started",
+     "node": "validation",
+     "elapsed_ms": 119144.058,
+     "status": "ok",
+     "error_code": ""
+    },
+    {
+     "event": "node_completed",
+     "node": "validation",
+     "elapsed_ms": 119145.018,
+     "status": "ok",
+     "error_code": ""
+    }
+   ],
+   "dangling_spans": [],
+   "retryable_failure_count": 0,
+   "observed_retry_count": 0
+  },
+  "privacy_contract": "identity_free_scalars_only"
+ }
+}

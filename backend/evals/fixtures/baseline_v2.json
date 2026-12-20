@@ -1,0 +1,1198 @@
+{
+  "schema_version": "1.0",
+  "fixtures": [
+    {
+      "fixture_id": "shenzhen_nanshan_v2",
+      "search_scope": {
+        "city": "深圳",
+        "district": "南山区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "深圳南山固定测试场所候选",
+          "restaurant_results": "深圳南山固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"多云\",\"day_temp\":\"31\",\"night_temp\":\"26\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "深圳湾公园",
+                "address": "深圳市南山区滨海大道",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1200,
+                "location": {
+                  "longitude": 113.9518,
+                  "latitude": 22.4864
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "保利国际影城南山店",
+                "address": "深圳市南山区文心五路",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1800,
+                "location": {
+                  "longitude": 113.9419,
+                  "latitude": 22.5178
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "南山博物馆",
+                "address": "深圳市南山区南山大道",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "展览",
+                  "文化",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2100,
+                "location": {
+                  "longitude": 113.9248,
+                  "latitude": 22.5332
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "深圳海岸城购物中心",
+                "address": "深圳市南山区文心五路",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "亲子",
+                  "购物"
+                ],
+                "category": "venue",
+                "distance": 1700,
+                "location": {
+                  "longitude": 113.9407,
+                  "latitude": 22.5184
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "木屋烧烤南山店",
+                "address": "深圳市南山区南海大道",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1600,
+                "location": {
+                  "longitude": 113.9291,
+                  "latitude": 22.5221
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "绿野轻食南山店",
+                "address": "深圳市南山区科苑路",
+                "type": "轻食",
+                "keyword": "轻食",
+                "aliases": [
+                  "素食",
+                  "健康",
+                  "低卡"
+                ],
+                "category": "restaurant",
+                "distance": 1400,
+                "location": {
+                  "longitude": 113.9461,
+                  "latitude": 22.5311
+                },
+                "average_cost": 40,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "海底捞火锅海岸城店",
+                "address": "深圳市南山区海岸城",
+                "type": "火锅",
+                "keyword": "餐厅",
+                "aliases": [
+                  "火锅",
+                  "聚餐"
+                ],
+                "category": "restaurant",
+                "distance": 1750,
+                "location": {
+                  "longitude": 113.9412,
+                  "latitude": 22.5189
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：深圳湾公园、保利国际影城南山店、南山博物馆、深圳海岸城购物中心。",
+          "restaurant_results": "固定测试餐饮：木屋烧烤南山店、绿野轻食南山店、海底捞火锅海岸城店。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"多云\",\"day_temp\":\"31\",\"night_temp\":\"26\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "beijing_chaoyang_v2",
+      "search_scope": {
+        "city": "北京",
+        "district": "朝阳区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "北京朝阳固定测试场所候选",
+          "restaurant_results": "北京朝阳固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"多云\",\"night_weather\":\"晴\",\"day_temp\":\"30\",\"night_temp\":\"23\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "朝阳公园",
+                "address": "北京市朝阳区朝阳公园南路",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1300,
+                "location": {
+                  "longitude": 116.4824,
+                  "latitude": 39.9441
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "万达影城CBD店",
+                "address": "北京市朝阳区建国路",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1900,
+                "location": {
+                  "longitude": 116.4731,
+                  "latitude": 39.9084
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "中国农业博物馆",
+                "address": "北京市朝阳区东三环北路",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "展览",
+                  "文化",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2200,
+                "location": {
+                  "longitude": 116.4618,
+                  "latitude": 39.9418
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "蓝色港湾",
+                "address": "北京市朝阳区朝阳公园路",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "亲子",
+                  "购物"
+                ],
+                "category": "venue",
+                "distance": 1600,
+                "location": {
+                  "longitude": 116.4829,
+                  "latitude": 39.9487
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "炙子烤肉朝阳店",
+                "address": "北京市朝阳区工体北路",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1700,
+                "location": {
+                  "longitude": 116.4511,
+                  "latitude": 39.9362
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "叶钵斋素食馆",
+                "address": "北京市朝阳区麦子店街",
+                "type": "素食",
+                "keyword": "素食",
+                "aliases": [
+                  "轻食",
+                  "健康",
+                  "低卡"
+                ],
+                "category": "restaurant",
+                "distance": 1500,
+                "location": {
+                  "longitude": 116.4677,
+                  "latitude": 39.9501
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "京味小馆朝阳店",
+                "address": "北京市朝阳区甜水园街",
+                "type": "中餐",
+                "keyword": "餐厅",
+                "aliases": [
+                  "聚餐",
+                  "晚饭"
+                ],
+                "category": "restaurant",
+                "distance": 1800,
+                "location": {
+                  "longitude": 116.4881,
+                  "latitude": 39.9255
+                },
+                "average_cost": 70,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：朝阳公园、万达影城CBD店、中国农业博物馆、蓝色港湾。",
+          "restaurant_results": "固定测试餐饮：炙子烤肉朝阳店、叶钵斋素食馆、京味小馆朝阳店。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"多云\",\"night_weather\":\"晴\",\"day_temp\":\"30\",\"night_temp\":\"23\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "shanghai_pudong_v2",
+      "search_scope": {
+        "city": "上海",
+        "district": "浦东新区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "上海浦东固定测试场所候选",
+          "restaurant_results": "上海浦东固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"阴\",\"night_weather\":\"多云\",\"day_temp\":\"32\",\"night_temp\":\"27\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "世纪公园",
+                "address": "上海市浦东新区锦绣路",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1100,
+                "location": {
+                  "longitude": 121.5506,
+                  "latitude": 31.2154
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "浦东嘉里影城",
+                "address": "上海市浦东新区花木路",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1650,
+                "location": {
+                  "longitude": 121.5625,
+                  "latitude": 31.2118
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "上海科技馆",
+                "address": "上海市浦东新区世纪大道",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "科技馆",
+                  "展览",
+                  "亲子",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2000,
+                "location": {
+                  "longitude": 121.5441,
+                  "latitude": 31.2188
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "正大广场",
+                "address": "上海市浦东新区陆家嘴西路",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "购物"
+                ],
+                "category": "venue",
+                "distance": 2300,
+                "location": {
+                  "longitude": 121.4995,
+                  "latitude": 31.2398
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "浦东江畔烧烤店",
+                "address": "上海市浦东新区商城路",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1700,
+                "location": {
+                  "longitude": 121.5152,
+                  "latitude": 31.2301
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "清蔬素食馆浦东店",
+                "address": "上海市浦东新区芳甸路",
+                "type": "素食",
+                "keyword": "素食",
+                "aliases": [
+                  "轻食",
+                  "健康",
+                  "低卡"
+                ],
+                "category": "restaurant",
+                "distance": 1450,
+                "location": {
+                  "longitude": 121.5582,
+                  "latitude": 31.2224
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "上海本帮小馆",
+                "address": "上海市浦东新区世纪大道",
+                "type": "中餐",
+                "keyword": "餐厅",
+                "aliases": [
+                  "聚餐",
+                  "晚饭"
+                ],
+                "category": "restaurant",
+                "distance": 1550,
+                "location": {
+                  "longitude": 121.5426,
+                  "latitude": 31.2252
+                },
+                "average_cost": 70,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：世纪公园、浦东嘉里影城、上海科技馆、正大广场。",
+          "restaurant_results": "固定测试餐饮：浦东江畔烧烤店、清蔬素食馆浦东店、上海本帮小馆。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"阴\",\"night_weather\":\"多云\",\"day_temp\":\"32\",\"night_temp\":\"27\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "guangzhou_tianhe_v2",
+      "search_scope": {
+        "city": "广州",
+        "district": "天河区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "广州天河固定测试场所候选",
+          "restaurant_results": "广州天河固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"阵雨\",\"day_temp\":\"33\",\"night_temp\":\"27\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "天河公园",
+                "address": "广州市天河区黄埔大道",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1250,
+                "location": {
+                  "longitude": 113.3722,
+                  "latitude": 23.1244
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "飞扬影城天河城店",
+                "address": "广州市天河区天河路",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1750,
+                "location": {
+                  "longitude": 113.3226,
+                  "latitude": 23.1318
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "广东省博物馆",
+                "address": "广州市天河区珠江东路",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "展览",
+                  "文化",
+                  "亲子",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2100,
+                "location": {
+                  "longitude": 113.3245,
+                  "latitude": 23.1067
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "天环广场",
+                "address": "广州市天河区天河路",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "购物"
+                ],
+                "category": "venue",
+                "distance": 1650,
+                "location": {
+                  "longitude": 113.3237,
+                  "latitude": 23.1321
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "炭火烧烤天河店",
+                "address": "广州市天河区体育西路",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1550,
+                "location": {
+                  "longitude": 113.3201,
+                  "latitude": 23.1294
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "岭南素食馆",
+                "address": "广州市天河区珠江新城",
+                "type": "素食",
+                "keyword": "素食",
+                "aliases": [
+                  "轻食",
+                  "健康",
+                  "低卡"
+                ],
+                "category": "restaurant",
+                "distance": 1450,
+                "location": {
+                  "longitude": 113.3248,
+                  "latitude": 23.1182
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "粤味小馆天河店",
+                "address": "广州市天河区花城大道",
+                "type": "粤菜",
+                "keyword": "餐厅",
+                "aliases": [
+                  "聚餐",
+                  "晚饭"
+                ],
+                "category": "restaurant",
+                "distance": 1700,
+                "location": {
+                  "longitude": 113.3267,
+                  "latitude": 23.1195
+                },
+                "average_cost": 70,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：天河公园、飞扬影城天河城店、广东省博物馆、天环广场。",
+          "restaurant_results": "固定测试餐饮：炭火烧烤天河店、岭南素食馆、粤味小馆天河店。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"阵雨\",\"day_temp\":\"33\",\"night_temp\":\"27\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "chengdu_jinjiang_v2",
+      "search_scope": {
+        "city": "成都",
+        "district": "锦江区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "成都锦江固定测试场所候选",
+          "restaurant_results": "成都锦江固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"多云\",\"night_weather\":\"小雨\",\"day_temp\":\"29\",\"night_temp\":\"23\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "塔子山公园",
+                "address": "成都市锦江区迎晖路",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1350,
+                "location": {
+                  "longitude": 104.1247,
+                  "latitude": 30.6428
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "百丽宫影城太古里店",
+                "address": "成都市锦江区中纱帽街",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1850,
+                "location": {
+                  "longitude": 104.0832,
+                  "latitude": 30.6531
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "锦江文化展览馆",
+                "address": "成都市锦江区红星路",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "展览",
+                  "文化",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2050,
+                "location": {
+                  "longitude": 104.0865,
+                  "latitude": 30.6571
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "成都IFS",
+                "address": "成都市锦江区红星路三段",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "购物"
+                ],
+                "category": "venue",
+                "distance": 1600,
+                "location": {
+                  "longitude": 104.0814,
+                  "latitude": 30.6542
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "锦江炭火烧烤",
+                "address": "成都市锦江区东大街",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1500,
+                "location": {
+                  "longitude": 104.0903,
+                  "latitude": 30.6488
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "清心素食馆锦江店",
+                "address": "成都市锦江区三圣街",
+                "type": "素食",
+                "keyword": "素食",
+                "aliases": [
+                  "轻食",
+                  "健康",
+                  "低卡"
+                ],
+                "category": "restaurant",
+                "distance": 1400,
+                "location": {
+                  "longitude": 104.0811,
+                  "latitude": 30.6509
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "川味小馆春熙店",
+                "address": "成都市锦江区春熙路",
+                "type": "川菜",
+                "keyword": "餐厅",
+                "aliases": [
+                  "聚餐",
+                  "晚饭"
+                ],
+                "category": "restaurant",
+                "distance": 1650,
+                "location": {
+                  "longitude": 104.0808,
+                  "latitude": 30.6549
+                },
+                "average_cost": 70,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：塔子山公园、百丽宫影城太古里店、锦江文化展览馆、成都IFS。",
+          "restaurant_results": "固定测试餐饮：锦江炭火烧烤、清心素食馆锦江店、川味小馆春熙店。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"多云\",\"night_weather\":\"小雨\",\"day_temp\":\"29\",\"night_temp\":\"23\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "shenzhen_nanshan_rainy_v2",
+      "search_scope": {
+        "city": "深圳",
+        "district": "南山区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "深圳南山暴雨固定测试室内候选",
+          "restaurant_results": "深圳南山暴雨固定测试餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"暴雨\",\"night_weather\":\"大雨\",\"day_temp\":\"27\",\"night_temp\":\"24\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "保利国际影城南山店",
+                "address": "深圳市南山区文心五路",
+                "type": "电影院",
+                "keyword": "电影",
+                "aliases": [
+                  "影城",
+                  "看电影",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 1800,
+                "location": {
+                  "longitude": 113.9419,
+                  "latitude": 22.5178
+                },
+                "average_cost": 60,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "南山博物馆",
+                "address": "深圳市南山区南山大道",
+                "type": "博物馆",
+                "keyword": "博物馆",
+                "aliases": [
+                  "展览",
+                  "文化",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2100,
+                "location": {
+                  "longitude": 113.9248,
+                  "latitude": 22.5332
+                },
+                "average_cost": 20,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "深圳海岸城购物中心",
+                "address": "深圳市南山区文心五路",
+                "type": "购物中心",
+                "keyword": "商场",
+                "aliases": [
+                  "室内",
+                  "亲子"
+                ],
+                "category": "venue",
+                "distance": 1700,
+                "location": {
+                  "longitude": 113.9407,
+                  "latitude": 22.5184
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "绿野轻食南山店",
+                "address": "深圳市南山区科苑路",
+                "type": "轻食",
+                "keyword": "轻食",
+                "aliases": [
+                  "素食",
+                  "健康"
+                ],
+                "category": "restaurant",
+                "distance": 1400,
+                "location": {
+                  "longitude": 113.9461,
+                  "latitude": 22.5311
+                },
+                "average_cost": 40,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "海底捞火锅海岸城店",
+                "address": "深圳市南山区海岸城",
+                "type": "火锅",
+                "keyword": "餐厅",
+                "aliases": [
+                  "火锅",
+                  "聚餐"
+                ],
+                "category": "restaurant",
+                "distance": 1750,
+                "location": {
+                  "longitude": 113.9412,
+                  "latitude": 22.5189
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "暴雨固定测试室内候选：保利国际影城南山店、南山博物馆、深圳海岸城购物中心。",
+          "restaurant_results": "固定测试餐饮：绿野轻食南山店、海底捞火锅海岸城店。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"暴雨\",\"night_weather\":\"大雨\",\"day_temp\":\"27\",\"night_temp\":\"24\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [
+          "雨天偏好室内"
+        ],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测记忆：雨天优先室内。"
+      }
+    },
+    {
+      "fixture_id": "beijing_chaoyang_sparse_v2",
+      "search_scope": {
+        "city": "北京",
+        "district": "朝阳区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "北京朝阳固定测试仅有一个场所候选",
+          "restaurant_results": "固定测试餐饮候选为空",
+          "weather_response": "[]",
+          "availability_info": {
+            "available": false,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "朝阳公园",
+                "address": "北京市朝阳区朝阳公园南路",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外"
+                ],
+                "category": "venue",
+                "distance": 1300,
+                "location": {
+                  "longitude": 116.4824,
+                  "latitude": 39.9441
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": []
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试仅有场所候选：朝阳公园。",
+          "restaurant_results": "固定测试餐饮候选为空。",
+          "weather_response": "[]",
+          "availability_info": {
+            "available": false,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "shanghai_pudong_empty_v2",
+      "search_scope": {
+        "city": "上海",
+        "district": "浦东新区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "固定测试场所候选为空",
+          "restaurant_results": "固定测试餐饮候选为空",
+          "weather_response": "[]",
+          "availability_info": {
+            "available": false,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [],
+            "restaurants": []
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试场所候选为空。",
+          "restaurant_results": "固定测试餐饮候选为空。",
+          "weather_response": "[]",
+          "availability_info": {
+            "available": false,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "tool_responses": [
+        {
+          "tool_name": "search_poi_catalog",
+          "arguments": {
+            "fixture_id": "shanghai_pudong_empty_v2"
+          },
+          "result": []
+        }
+      ],
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    },
+    {
+      "fixture_id": "shenzhen_nanshan_missing_v2",
+      "search_scope": {
+        "city": "深圳",
+        "district": "南山区"
+      },
+      "contexts": {
+        "fast": {
+          "venue_results": "深圳南山固定测试缺失坐标候选",
+          "restaurant_results": "深圳南山固定测试缺失坐标餐饮候选",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"多云\",\"day_temp\":\"31\",\"night_temp\":\"26\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          },
+          "poi_candidates": {
+            "venues": [
+              {
+                "name": "深圳湾公园",
+                "address": "深圳市南山区滨海大道",
+                "type": "公园",
+                "keyword": "公园",
+                "aliases": [
+                  "景点",
+                  "户外",
+                  "散步"
+                ],
+                "category": "venue",
+                "distance": 1200,
+                "location": {
+                  "longitude": 113.9518,
+                  "latitude": 22.4864
+                },
+                "average_cost": 0,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "南山文体中心体育馆",
+                "address": "深圳市南山区南头街道",
+                "type": "体育馆",
+                "keyword": "演唱会",
+                "aliases": [
+                  "演出",
+                  "体育馆",
+                  "室内"
+                ],
+                "category": "venue",
+                "distance": 2200,
+                "average_cost": 100,
+                "price_source": "curated_v1"
+              }
+            ],
+            "restaurants": [
+              {
+                "name": "木屋烧烤南山店",
+                "address": "深圳市南山区南海大道",
+                "type": "烧烤",
+                "keyword": "烧烤",
+                "aliases": [
+                  "烤肉"
+                ],
+                "category": "restaurant",
+                "distance": 1600,
+                "location": {
+                  "longitude": 113.9291,
+                  "latitude": 22.5221
+                },
+                "average_cost": 90,
+                "price_source": "curated_v1"
+              },
+              {
+                "name": "南山椰子鸡",
+                "address": "深圳市南山区海岸城",
+                "type": "海南菜",
+                "keyword": "椰子鸡",
+                "aliases": [
+                  "清补凉",
+                  "养生",
+                  "火锅"
+                ],
+                "category": "restaurant",
+                "distance": 1900,
+                "average_cost": 80,
+                "price_source": "curated_v1"
+              }
+            ]
+          }
+        },
+        "agent": {
+          "venue_results": "固定测试候选：深圳湾公园、南山文体中心体育馆。",
+          "restaurant_results": "固定测试餐饮：木屋烧烤南山店、南山椰子鸡。",
+          "weather_response": "[{\"date\":\"2026-08-01\",\"day_weather\":\"晴\",\"night_weather\":\"多云\",\"day_temp\":\"31\",\"night_temp\":\"26\"}]",
+          "availability_info": {
+            "available": true,
+            "source": "fixed_replay"
+          }
+        }
+      },
+      "memory_context": {
+        "used_labels": [],
+        "stable_preferences": [],
+        "scenario_preferences": [],
+        "object_memories": [],
+        "prompt": "固定评测不注入历史偏好。"
+      }
+    }
+  ]
+}

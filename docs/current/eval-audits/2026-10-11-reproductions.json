@@ -1,0 +1,126 @@
+{
+  "audit_date": "2026-10-11",
+  "scope": "synthetic offline scorer probes; no live LLM/Amap calls",
+  "existing_eval_tests": {
+    "run": 87,
+    "passed": 86,
+    "failed": 1,
+    "failure": "test_search_signature_matches_amap_service: replay missing raise_on_error"
+  },
+  "reproductions": [
+    {
+      "finding": "missing_eat_activity_score_100",
+      "activity_type_hits": {
+        "play": true,
+        "eat": false
+      },
+      "activity_type_score": 100.0,
+      "acceptance_passed": false
+    },
+    {
+      "finding": "invalid_coordinates_pass_and_score_100",
+      "grounded_poi_ratio": 1.0,
+      "grounding_score": 100.0,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "shenzhen_identity_with_beijing_coordinates_pass",
+      "grounded_poi_ratio": 1.0,
+      "grounding_score": 100.0,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "hard_budget_110_for_limit_100_pass",
+      "budget_total": 110.0,
+      "budget_score": 80,
+      "budget_passed": true,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "four_confirmed_people_but_plan_one_person_price",
+      "fixture_unit_price": 60,
+      "confirmed_group_size": 4,
+      "budget_total": 60.0,
+      "budget_passed": true,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "one_unknown_poi_discards_known_cost_and_uses_self_report",
+      "budget_total": 1.0,
+      "budget_passed": true,
+      "grounding_score": 50.0,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "cinema_twenty_minutes_in_one_hour_pass_despite_timeline_score_0",
+      "timeline_feasible": true,
+      "timeline_score": 0.0,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "runner_and_explainer_disagree",
+      "runner": {
+        "keyword_hits": {
+          "电影": true
+        },
+        "acceptance_passed": true
+      },
+      "explainer": {
+        "acceptance_passed": false,
+        "acceptance_failures": [
+          "required_keywords"
+        ]
+      }
+    },
+    {
+      "finding": "correct_degraded_without_plan_fails_budget",
+      "case_id": "impossible_budget_sz",
+      "expected_status_passed": true,
+      "budget_total": null,
+      "budget_passed": false,
+      "acceptance_failures": [
+        "budget_limit"
+      ],
+      "acceptance_passed": false
+    },
+    {
+      "finding": "correct_degraded_without_plan_fails_budget",
+      "case_id": "compound_conflict_gz",
+      "expected_status_passed": true,
+      "budget_total": null,
+      "budget_passed": false,
+      "acceptance_failures": [
+        "budget_limit"
+      ],
+      "acceptance_passed": false
+    },
+    {
+      "finding": "scalar_budget_varies_but_stability_says_stable",
+      "budget_totals": [
+        90.0,
+        95.0
+      ],
+      "stability_status": "STABLE"
+    },
+    {
+      "finding": "replay_provider_missing_raise_on_error",
+      "error_type": "TypeError",
+      "message": "FixedReplayProvider.search_poi_rest() got an unexpected keyword argument 'raise_on_error'"
+    },
+    {
+      "finding": "required_evidence_unknown_but_validator_gate_pass",
+      "quality_report": {
+        "passed": true,
+        "score": 100,
+        "requirements_verified": false,
+        "needs_requirement_review": true
+      },
+      "validator_passed": true,
+      "acceptance_passed": true
+    },
+    {
+      "finding": "zero_budget_crashes_scorer",
+      "error_type": "ZeroDivisionError"
+    }
+  ]
+}
